@@ -1,0 +1,16 @@
+# OS & Editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Environment & Secrets
+.env
+.env.*
+
+# Build & Caches
+__pycache__/
+*.py[cod]
+node_modules/
+dist/
+build/
